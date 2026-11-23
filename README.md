@@ -165,6 +165,8 @@ batch RC simulation. Configuration set/export/apply and action logging were
 also exercised with a temporary HOME; the real shell rc file was not touched.
 Windows command paths are
 implemented to documented Chocolatey/WinGet command syntax and covered by
-mocked tests, but remain unverified on a real Windows machine. The CI workflow
-has not run during this build. See [the design document](docs/design-document.md)
-for the detailed verification boundary.
+mocked tests, but remain unverified on a real Windows machine.
+GitHub Actions passed all 108 tests on Python 3.10, 3.11, and 3.12 and verified
+the installed console command on each version. See the
+[validation report](docs/validation-report.md) for the run link and results,
+and [the design document](docs/design-document.md) for the verification boundary.

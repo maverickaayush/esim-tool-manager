@@ -119,8 +119,10 @@ than a version-changing upgrade. The CLI's real
 then detected it, `doctor --tool ngspice` reported healthy checked
 dependencies, and a batch RC simulation completed with 59 data rows.
 `doctor --fix --dry-run` is safe to run without changing packages.
-The GitHub Actions workflow has been written for Ubuntu/Python 3.10–3.12 but
-has not run in this workspace. Windows Chocolatey/WinGet paths were tested
+The GitHub Actions workflow passed all 108 tests on Ubuntu/Python 3.10, 3.11,
+and 3.12, including package installation and a console entry point smoke check.
+The [validation report](validation-report.md) links the completed run.
+Windows Chocolatey/WinGet paths were tested
 with mocks only; a real Windows machine is required to verify package feeds,
 installation behavior, PATH refresh, and GUI-free execution there. No macOS
 backend has been implemented.
