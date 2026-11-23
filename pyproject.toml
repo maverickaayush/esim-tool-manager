@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "esim-tool-manager"
+version = "0.2.0"
+description = "Manage eSim external tools on Linux and Windows"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = []
+
+[project.scripts]
+esim-tool-manager = "esim_tool_manager.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["esim_tool_manager*"]
