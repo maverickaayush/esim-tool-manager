@@ -1,4 +1,4 @@
-# eSim Tool Manager — design document
+# eSim Tool Manager: design document
 
 FOSSEE Winter Internship 2026, eSim Screening Task 5.
 

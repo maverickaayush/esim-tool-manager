@@ -1,4 +1,4 @@
-# eSim Tool Manager — validation report
+# eSim Tool Manager: validation report
 
 FOSSEE Winter Internship 2026, eSim Screening Task 5.
 
